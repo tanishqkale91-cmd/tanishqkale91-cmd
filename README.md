@@ -11,11 +11,6 @@
 ![Stars](https://img.shields.io/github/stars/tanishqkale91-cmd?style=for-the-badge&logo=github&color=7153c7&labelColor=241c32)
 ![Last Commit](https://img.shields.io/github/last-commit/tanishqkale91-cmd/tanishqkale91-cmd?style=for-the-badge&color=d96c9c&labelColor=241c32)
 
-<br/>
-
-
-
-
 </div>
 
 ---
@@ -59,13 +54,13 @@ I'm a B.Tech student who loves turning ideas into clean, expressive, responsive 
 
 <div align="center">
 
-### Languages
+### 💻 Languages
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### Frontend and Motion
+### 🎨 Frontend and Motion
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -74,14 +69,16 @@ I'm a B.Tech student who loves turning ideas into clean, expressive, responsive 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
 
-### Backend and Databases
+### ⚙️ Backend and Databases
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Design, Tools and AI
+### 🧰 Design, Tools and AI
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
@@ -89,11 +86,12 @@ I'm a B.Tech student who loves turning ideas into clean, expressive, responsive 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![GNOME](https://img.shields.io/badge/GNOME-4A86CF?style=for-the-badge&logo=gnome&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-### Deployment
+### 🚀 Deployment
 
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
@@ -103,15 +101,12 @@ I'm a B.Tech student who loves turning ideas into clean, expressive, responsive 
 
 ---
 
-
-
----
-
 ## 📊 GitHub Activity
 
 <div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tanishqkale91-cmd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tanishqkale91-cmd&layout=compact&theme=tokyonight&hide_border=true)
 
 ![Streak](https://streak-stats.demolab.com/?user=tanishqkale91-cmd&theme=tokyonight&hide_border=true)
